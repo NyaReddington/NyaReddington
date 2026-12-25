@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**NyaReddington/NyaReddington** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0057b8,100:00a9e0&height=220&section=header&text=NyaReddington&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=🖐️%20加入五月天，永远不会太迟&descAlignY=58&descSize=22" width="100%"/>
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0057B8&center=true&vCenter=true&width=560&lines=人生海海+%F0%9F%8C%8A;倔强+%E2%9C%8A;温柔+%F0%9F%8C%99;突然好想你+%F0%9F%92%99;OAOA+%F0%9F%8E%B8;%E8%AF%BA%E4%BA%9A%E6%96%B9%E8%88%9F+%F0%9F%9A%A2;%E8%87%AA%E4%BC%A0+%F0%9F%93%96" alt="Typing SVG" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Followers](https://img.shields.io/github/followers/NyaReddington?style=for-the-badge&logo=github&color=0057b8)
+![Stars](https://img.shields.io/github/stars/NyaReddington?style=for-the-badge&logo=github&color=00a9e0)
+
+</div>
+
+### 🎸 常用工具箱
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=ts,js,python,go,docker,linux,cloudflare,git,vscode,nginx&theme=light" />
+</div>
+
+### 🔥 提交动态
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=NyaReddington&theme=tokyonight&hide_border=true&locale=zh_Hans" />
+</div>
+
+### 📖 我的自传
+
+> 从诺亚方舟到回到那一天，一路倔强，一路温柔。
+
+### 🚢 最近在折腾
+
+- ☁️ Cloudflare Workers 自托管小服务
+- 🐳 Docker / VPS 运维
+- 🥕 和卜卜一起，回到那一天
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00a9e0,100:0057b8&height=120&section=footer" width="100%"/>
+</div>
